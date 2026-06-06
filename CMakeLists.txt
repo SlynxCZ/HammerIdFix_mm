@@ -38,11 +38,6 @@ list(APPEND SOURCE_FILES
     ${SOURCESDK_DIR}/entity2/entityidentity.cpp
     ${SOURCESDK_DIR}/entity2/entitysystem.cpp
     ${SOURCESDK_DIR}/entity2/entitykeyvalues.cpp
-    ${METAMOD_DIR}/core/sourcehook/sourcehook.cpp
-    ${METAMOD_DIR}/core/sourcehook/sourcehook_impl_chookidman.cpp
-    ${METAMOD_DIR}/core/sourcehook/sourcehook_impl_chookmaninfo.cpp
-    ${METAMOD_DIR}/core/sourcehook/sourcehook_impl_cvfnptr.cpp
-    ${METAMOD_DIR}/core/sourcehook/sourcehook_impl_cproto.cpp
     vendor/dynlibutils/src/module.cpp
 )
 
