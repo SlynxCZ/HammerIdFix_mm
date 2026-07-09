@@ -1,14 +1,11 @@
-﻿// Author: Michal Přikryl (Slynx) <github.com/SlynxCZ>
+// Author: Michal Přikryl (Slynx) <github.com/SlynxCZ>
 
 #include "plugin.h"
 #include "utils.hpp"
 
 #include "mempatch.h"
-#include "macros.h"
 #include "memaddr.hpp"
 #include "module.hpp"
-#include "virtual.hpp"
-#include "vthook.hpp"
 
 #include "eiface.h"
 #include "iserver.h"
